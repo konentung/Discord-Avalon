@@ -1,0 +1,25 @@
+{
+  "name": "avalon-backend",
+  "version": "0.1.0",
+  "description": "阿瓦隆（The Resistance: Avalon）遊戲核心邏輯",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node examples/demo.ts",
+    "demo:counts": "ts-node examples/player-count-tests.ts",
+    "typecheck": "tsc --noEmit",
+    "bot:deploy": "ts-node bot/deploy.ts",
+    "bot:dev": "ts-node bot/index.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2"
+  }
+}
